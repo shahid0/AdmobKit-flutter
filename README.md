@@ -5,7 +5,7 @@
 Google AdMob for Flutter on Android and iOS, with one small API.
 AdmobKit handles consent, preloading, queueing, retries, freshness, offline handling, and fullscreen ownership. Your app declares placements, shows ads at transitions, and mounts ad widgets.
 
-**Full documentation:** [Recipes](GUIDErecipes.md) · [Best practices](GUIDEbest-practices.md) · [Design decisions](GUIDEdesign-decisions.md) · [API reference](GUIDEapi.md) · [Native ads](GUIDEnative-ads.md) · [Platform setup](GUIDEsetup.md) · [Troubleshooting](GUIDEtroubleshooting.md) · [Migrating from 0.0.2](GUIDEmigration.md)
+**Full documentation:** [Recipes](doc/recipes.md) · [Best practices](doc/best-practices.md) · [Design decisions](doc/design-decisions.md) · [API reference](doc/api.md) · [Native ads](doc/native-ads.md) · [Platform setup](doc/setup.md) · [Troubleshooting](doc/troubleshooting.md) · [Migrating from 0.0.2](doc/migration.md)
 
 ## Contents
 
@@ -55,7 +55,7 @@ flutter pub add admob_kit_flutter
 <string>This identifier helps us deliver personalized advertisements to you.</string>
 ```
 
-The values above are Google's test app IDs; replace them with yours before release. Rebuild the app after changing these files. Consent messages and test devices are covered in [Platform setup](GUIDEsetup.md).
+The values above are Google's test app IDs; replace them with yours before release. Rebuild the app after changing these files. Consent messages and test devices are covered in [Platform setup](doc/setup.md).
 
 ## Minimal app
 
@@ -370,3 +370,7 @@ npx skills add shahid0/AdmobKit-flutter
 ## License
 
 [MIT](https://github.com/shahid0/AdmobKit-flutter/blob/main/LICENSE)
+
+## Author
+
+Created and maintained by [Shahid Hussain](https://shahidhussain.dev/), senior mobile & web engineer. The SwiftUI version is [AdMobKit](https://github.com/shahid0/AdMobKit).
